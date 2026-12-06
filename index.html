@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ШАРКО FAMILY</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#faf3eb;color:#292323;font-family:Arial,sans-serif}
+header{text-align:center;padding:25px;background:#a50000;color:white}
+.logo{font-family:Georgia,serif;font-size:38px;letter-spacing:5px}
+.subtitle{font-size:12px;letter-spacing:3px}
+main{max-width:600px;margin:auto;padding:18px 16px 100px}
+h2{font-size:24px;margin:12px 0}
+p{line-height:1.5}
+.card{background:white;border-radius:20px;padding:20px;margin-bottom:16px;box-shadow:0 4px 15px #00000008}
+.vip{background:linear-gradient(135deg,#b60000,#680008);color:white}
+.price{font-size:34px;font-weight:bold;margin:12px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{background:white;border:1px solid #eadbd0;border-radius:18px;padding:20px 8px;text-align:center;color:#850000;font-size:14px;min-height:110px}
+.tile span{display:block;font-size:29px;margin-bottom:12px}
+button{font:inherit;cursor:pointer}
+.btn{background:#a50000;color:white;border:0;border-radius:12px;padding:14px;width:100%;margin-top:10px}
+.vip .btn{background:#fff5e8;color:#a50000}
+nav{position:fixed;bottom:0;left:0;right:0;background:white;display:flex;justify-content:space-around;padding:12px 4px calc(12px + env(safe-area-inset-bottom));border-top:1px solid #eadbd0}
+nav button{background:none;border:0;color:#a50000;font-size:11px}
+nav span{display:block;font-size:24px;margin-bottom:5px}
+.small{font-size:12px;color:#87756d}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">ШАРКО</div>
+<div class="subtitle">ЦЕНТР КРАСОТЫ</div>
+</header>
+
+<main>
+<div id="home" class="page">
+<h2>Добро пожаловать! ❤️</h2>
+<p>Ваше пространство красоты и заботы о себе.</p>
+
+<div class="card vip">
+<div>♔ ПОДПИСКА ШАРКО ЦЕНТР</div>
+<div class="price">790 ₽ / мес.</div>
+<p>Больше выгоды, бонусов и привилегий.</p>
+<button class="btn" onclick="show('subscription')">Подробнее о подписке</button>
+</div>
+
+<div class="card">
+<div>Ваш бонусный баланс</div>
+<div class="price" style="color:#a50000">— ₽</div>
+<div class="small">Будет доступен после подключения личного кабинета</div>
+</div>
+
+<div class="grid">
+<button class="tile" onclick="show('booking')"><span>📅</span>Онлайн-запись</button>
+<button class="tile" onclick="show('offers')"><span>🔥</span>Горящие окошки</button>
+<button class="tile" onclick="show('passes')"><span>💳</span>Абонементы</button>
+<button class="tile" onclick="show('gifts')"><span>🎁</span>Сертификаты</button>
+<button class="tile" onclick="show('services')"><span>🌸</span>Наши услуги</button>
+<button class="tile" onclick="show('offers')"><span>❤️</span>Акции и подарки</button>
+<button class="tile" onclick="show('friends')"><span>👥</span>Пригласить друга</button>
+<button class="tile" onclick="show('assistant')"><span>💬</span>Личный помощник</button>
+</div>
+</div>
+
+<div id="booking" class="page hidden">
+<h2>Онлайн-запись</h2>
+<div class="card">
+<p>Запись через приложение скоро станет доступна.</p>
+<a href="tel:+73422880056">Позвонить: 288-00-56</a>
+</div>
+</div>
+
+<div id="services" class="page hidden">
+<h2>Наши услуги</h2>
+<div class="card">Душ Шарко</div>
+<div class="card">LPG-массаж</div>
+<div class="card">Ручной массаж</div>
+<div class="card">Коррекция фигуры</div>
+<div class="card">Лазерная эпиляция</div>
+<div class="card">RF-лифтинг</div>
+<div class="card">Кресло Кегеля</div>
+<div class="card">SPA-программы</div>
+<button class="btn" onclick="show('booking')">Записаться</button>
+</div>
+
+<div id="subscription" class="page hidden">
+<h2>Подписка ШАРКО</h2>
+<div class="card vip">
+<div class="price">790 ₽ / мес.</div>
+<p>Специальные предложения, бонусы и привилегии для подписчиков.</p>
+</div>
+<div class="card">Управление подпиской появится после подключения системы.</div>
+</div>
+
+<div id="offers" class="page hidden">
+<h2>Акции и предложения</h2>
+<div class="card">Здесь будут персональные предложения и свободные окошки.</div>
+</div>
+
+<div id="passes" class="page hidden">
+<h2>Мои абонементы</h2>
+<div class="card">После подключения Арники здесь появятся ваши абонементы и остатки процедур.</div>
+</div>
+
+<div id="gifts" class="page hidden">
+<h2>Подарочные сертификаты</h2>
+<div class="card">Подарите близким заботу и красоту.</div>
+<div class="card">Покупка онлайн скоро станет доступна.</div>
+</div>
+
+<div id="friends" class="page hidden">
+<h2>Пригласить друга</h2>
+<div class="card">Здесь появится ваша персональная реферальная ссылка.</div>
+</div>
+
+<div id="assistant" class="page hidden">
+<h2>Личный помощник</h2>
+<div class="card">ИИ-консультант находится в разработке.</div>
+</div>
+
+<div id="profile" class="page hidden">
+<h2>Личный кабинет</h2>
+<div class="card">
+<p>Мои записи</p>
+<hr>
+<p>История посещений</p>
+<hr>
+<p>Бонусный баланс</p>
+<hr>
+<p>Моя подписка</p>
+<hr>
+<p>Персональные предложения</p>
+</div>
+<div class="small">Демонстрационная версия. Авторизация и синхронизация с Арникой пока не подключены.</div>
+</div>
+</main>
+
+<nav>
+<button onclick="show('home')"><span>⌂</span>Главная</button>
+<button onclick="show('booking')"><span>📅</span>Запись</button>
+<button onclick="show('offers')"><span>🔥</span>Акции</button>
+<button onclick="show('gifts')"><span>🎁</span>Подарки</button>
+<button onclick="show('profile')"><span>👤</span>Профиль</button>
+</nav>
+
+<script>
+const tg=window.Telegram?.WebApp;
+if(tg){tg.ready();tg.expand();}
+function show(id){
+document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));
+document.getElementById(id).classList.remove('hidden');
+window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
