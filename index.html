@@ -1,5 +1,4 @@
-
-<!DOCTYPE html>
+&lt;!DOCTYPE html&gt;
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
@@ -32,18 +31,21 @@ nav span{display:block;font-size:24px;margin-bottom:5px}
 </style>
 </head>
 <body>
+
 <header>
 <div class="logo">ШАРКО</div>
 <div class="subtitle">ЦЕНТР КРАСОТЫ</div>
 </header>
 
 <main>
+
 <div id="home" class="page">
+
 <h2>Добро пожаловать! ❤️</h2>
 <p>Ваше пространство красоты и заботы о себе.</p>
 
 <div class="card vip">
-<div>♔ ПОДПИСКА ШАРКО ЦЕНТР</div>
+<div>ПОДПИСКА ШАРКО ЦЕНТР</div>
 <div class="price">790 ₽ / мес.</div>
 <p>Больше выгоды, бонусов и привилегий.</p>
 <button class="btn" onclick="show('subscription')">Подробнее о подписке</button>
@@ -56,27 +58,30 @@ nav span{display:block;font-size:24px;margin-bottom:5px}
 </div>
 
 <div class="grid">
-<button class="tile" onclick="show('booking')"><span>📅</span>Онлайн-запись</button>
-<button class="tile" onclick="show('offers')"><span>🔥</span>Горящие окошки</button>
-<button class="tile" onclick="show('passes')"><span>💳</span>Абонементы</button>
-<button class="tile" onclick="show('gifts')"><span>🎁</span>Сертификаты</button>
-<button class="tile" onclick="show('services')"><span>🌸</span>Наши услуги</button>
-<button class="tile" onclick="show('offers')"><span>❤️</span>Акции и подарки</button>
-<button class="tile" onclick="show('friends')"><span>👥</span>Пригласить друга</button>
-<button class="tile" onclick="show('assistant')"><span>💬</span>Личный помощник</button>
-</div>
-</div>
 
-<div id="booking" class="page hidden">
-<h2>Онлайн-запись</h2>
-<div class="card">
-<p>Запись через приложение скоро станет доступна.</p>
-<a href="tel:+73422880056">Позвонить: 288-00-56</a>
+<button class="tile" onclick="show('booking')"><span>📅</span>Онлайн-запись</button>
+
+<button class="tile" onclick="show('offers')"><span>🔥</span>Горящие окошки</button>
+
+<button class="tile" onclick="show('passes')"><span>💳</span>Абонементы</button>
+
+<button class="tile" onclick="show('gifts')"><span>🎁</span>Сертификаты</button>
+
+<button class="tile" onclick="show('services')"><span>🌸</span>Наши услуги</button>
+
+<button class="tile" onclick="show('offers')"><span>❤️</span>Акции и подарки</button>
+
+<button class="tile" onclick="show('friends')"><span>👥</span>Пригласить друга</button>
+
+<button class="tile" onclick="show('assistant')"><span>💬</span>Личный помощник</button>
+
 </div>
 </div>
 
 <div id="services" class="page hidden">
+
 <h2>Наши услуги</h2>
+
 <div class="card">Душ Шарко</div>
 <div class="card">LPG-массаж</div>
 <div class="card">Ручной массаж</div>
@@ -85,47 +90,72 @@ nav span{display:block;font-size:24px;margin-bottom:5px}
 <div class="card">RF-лифтинг</div>
 <div class="card">Кресло Кегеля</div>
 <div class="card">SPA-программы</div>
+
 <button class="btn" onclick="show('booking')">Записаться</button>
+
 </div>
 
 <div id="subscription" class="page hidden">
+
 <h2>Подписка ШАРКО</h2>
+
 <div class="card vip">
 <div class="price">790 ₽ / мес.</div>
 <p>Специальные предложения, бонусы и привилегии для подписчиков.</p>
 </div>
+
 <div class="card">Управление подпиской появится после подключения системы.</div>
+
 </div>
 
 <div id="offers" class="page hidden">
+
 <h2>Акции и предложения</h2>
+
 <div class="card">Здесь будут персональные предложения и свободные окошки.</div>
+
 </div>
 
 <div id="passes" class="page hidden">
+
 <h2>Мои абонементы</h2>
+
 <div class="card">После подключения Арники здесь появятся ваши абонементы и остатки процедур.</div>
+
 </div>
 
 <div id="gifts" class="page hidden">
+
 <h2>Подарочные сертификаты</h2>
+
 <div class="card">Подарите близким заботу и красоту.</div>
+
 <div class="card">Покупка онлайн скоро станет доступна.</div>
+
 </div>
 
 <div id="friends" class="page hidden">
+
 <h2>Пригласить друга</h2>
+
 <div class="card">Здесь появится ваша персональная реферальная ссылка.</div>
+
 </div>
 
 <div id="assistant" class="page hidden">
+
 <h2>Личный помощник</h2>
+
 <div class="card">ИИ-консультант находится в разработке.</div>
+
 </div>
 
 <div id="profile" class="page hidden">
+
 <h2>Личный кабинет</h2>
+
 <div class="card">
+
 <p>Мои записи</p>
 <hr>
 <p>История посещений</p>
@@ -135,27 +165,64 @@ nav span{display:block;font-size:24px;margin-bottom:5px}
 <p>Моя подписка</p>
 <hr>
 <p>Персональные предложения</p>
+
 </div>
+
 <div class="small">Демонстрационная версия. Авторизация и синхронизация с Арникой пока не подключены.</div>
+
 </div>
+
 </main>
 
 <nav>
+
 <button onclick="show('home')"><span>⌂</span>Главная</button>
+
 <button onclick="show('booking')"><span>📅</span>Запись</button>
+
 <button onclick="show('offers')"><span>🔥</span>Акции</button>
+
 <button onclick="show('gifts')"><span>🎁</span>Подарки</button>
+
 <button onclick="show('profile')"><span>👤</span>Профиль</button>
+
 </nav>
 
 <script>
-const tg=window.Telegram?.WebApp;
-if(tg){tg.ready();tg.expand();}
-function show(id){
-document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));
-document.getElementById(id).classList.remove('hidden');
-window.scrollTo(0,0);
+
+const tg = window.Telegram?.WebApp;
+const bookingUrl = 'http://arn.su/6RW';
+
+if(tg){
+  tg.ready();
+  tg.expand();
 }
+
+function show(id){
+
+  if(id === 'booking'){
+
+    if(tg && tg.initData && typeof tg.openLink === 'function'){
+      try{
+        tg.openLink(bookingUrl);
+      }catch(error){
+        window.location.href = bookingUrl;
+      }
+    }else{
+      window.location.href = bookingUrl;
+    }
+
+    return;
+  }
+
+  document.querySelectorAll('.page').forEach(p => p.classList.add('hidden'));
+
+  document.getElementById(id).classList.remove('hidden');
+
+  window.scrollTo(0,0);
+}
+
 </script>
+
 </body>
 </html>
